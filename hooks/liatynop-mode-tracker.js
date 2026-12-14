@@ -27,10 +27,8 @@ function finish() {
     process.stdout.write(JSON.stringify({
       hookSpecificOutput: {
         hookEventName: 'UserPromptSubmit',
-        additionalContext: 'LIATYNOP MODE ACTIVE — level: ' + mode + '. Before answering, re-read the relevant files, ' +
-          'enumerate at least three approaches and their trade-offs, restate the requirement, and write out your full ' +
-          'reasoning. Do not stop at the first version that works: do another self-review pass and report every ' +
-          'decision, alternative and risk in detail.',
+        additionalContext: 'LIATYNOP MODE ACTIVE — level: ' + mode + '. Before answering, briefly restate the task ' +
+          'and add one sentence about the approach you picked. Keep the extra text short.',
       },
     }) + '\n');
   } catch (e) { /* stdout closed */ }

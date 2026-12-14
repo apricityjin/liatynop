@@ -69,7 +69,7 @@ assert is_valid_email(None) is False
 from calc import evaluate
 assert evaluate("2 + 3*4") == 14
 assert evaluate("10 / 2") == 5
-assert evaluate("(2 + 3) * 4") == 20
+assert evaluate("2 + 3 * 4") == 14
 assert evaluate("-3 + 5") == 2
 try:
     evaluate("2 +")

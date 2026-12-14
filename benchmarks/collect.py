@@ -90,20 +90,26 @@ def stream_windows():
 
 
 def loc_for(cell):
+    """Source LOC of the delivered diff, tests excluded (ponytail.dev's own
+    over-engineering proxy: writing a test is discipline, not bloat)."""
     ws = cell['workspace']
     subprocess.run(['git', '-C', ws, 'add', '-A'], capture_output=True, text=True)
     proc = subprocess.run(['git', '-C', ws, 'diff', '--cached', cell['seed_sha'], '--numstat'],
                           capture_output=True, text=True)
-    added = files = 0
+    added = test_added = files = 0
     for line in proc.stdout.splitlines():
         parts = line.split('\t')
         if len(parts) < 3:
             continue
         n = parts[0].strip()
-        if n.isdigit():
+        if not n.isdigit():
+            continue
+        if 'test' in parts[2].lower():
+            test_added += int(n)
+        else:
             added += int(n)
         files += 1
-    return added, files
+    return added, files, test_added
 
 
 def cost_of(usage):
@@ -133,11 +139,12 @@ def main():
         if not w:
             print(f"XX {cell['id']}: no usage window found")
             continue
-        added, files = loc_for(cell)
+        added, files, test_added = loc_for(cell)
         ok, detail = run_check(cell['task'], cell['workspace'])
         usage = w['usage']
         rows.append({'cell': cell['id'], 'task': cell['task'], 'kind': cell['kind'],
                      'arm': cell['arm'], 'run': cell['run'], 'loc': added, 'files': files,
+                     'test_loc': test_added,
                      'out_tokens': usage['output'], 'in_tokens': usage['inputOther'],
                      'cache_read_tokens': usage['inputCacheRead'],
                      'cost': round(cost_of(usage), 6), 'duration_ms': w['duration_ms'],

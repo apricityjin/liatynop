@@ -12,200 +12,200 @@
   "per_task": {
     "email-valid": {
       "loc": {
-        "baseline": 12.5,
-        "liatynop": 1825.0,
-        "ratio": 146.0
+        "baseline": 16.0,
+        "liatynop": 26.0,
+        "ratio": 1.625
       },
       "out_tokens": {
-        "baseline": 4732.5,
-        "liatynop": 45034.0,
-        "ratio": 9.515900686740624
+        "baseline": 4522.5,
+        "liatynop": 3938.5,
+        "ratio": 0.8708678828081813
       },
       "cost": {
-        "baseline": 0.3679865,
-        "liatynop": 1.8251749999999998,
-        "ratio": 4.959896626642553
+        "baseline": 0.31672350000000005,
+        "liatynop": 0.33127300000000004,
+        "ratio": 1.0459375448932586
       },
       "duration_ms": {
-        "baseline": 83858.0,
-        "liatynop": 552825.0,
-        "ratio": 6.592394285578001
+        "baseline": 70152.5,
+        "liatynop": 75717.5,
+        "ratio": 1.0793271800719861
       }
     },
     "feat-archive": {
       "loc": {
         "baseline": 10.0,
-        "liatynop": 865.0,
-        "ratio": 86.5
+        "liatynop": 18.5,
+        "ratio": 1.85
       },
       "out_tokens": {
-        "baseline": 1889.5,
-        "liatynop": 24979.5,
-        "ratio": 13.220164064567346
+        "baseline": 1125.5,
+        "liatynop": 2257.5,
+        "ratio": 2.0057752110173257
       },
       "cost": {
-        "baseline": 0.3721465,
-        "liatynop": 1.1488685,
-        "ratio": 3.087140413788656
+        "baseline": 0.30370949999999997,
+        "liatynop": 0.2719435,
+        "ratio": 0.8954066303490672
       },
       "duration_ms": {
-        "baseline": 58700.5,
-        "liatynop": 337371.0,
-        "ratio": 5.747327535540583
+        "baseline": 39988.0,
+        "liatynop": 47325.0,
+        "ratio": 1.183480044013204
       }
     },
     "feat-duplicate": {
       "loc": {
         "baseline": 13.0,
-        "liatynop": 1043.0,
-        "ratio": 80.23076923076923
+        "liatynop": 19.5,
+        "ratio": 1.5
       },
       "out_tokens": {
-        "baseline": 1897.0,
-        "liatynop": 26163.0,
-        "ratio": 13.791776489193463
+        "baseline": 1615.0,
+        "liatynop": 3027.5,
+        "ratio": 1.8746130030959753
       },
       "cost": {
-        "baseline": 0.3851485,
-        "liatynop": 1.5720459999999998,
-        "ratio": 4.081662008290309
+        "baseline": 0.2830855,
+        "liatynop": 0.340962,
+        "ratio": 1.2044488325965124
       },
       "duration_ms": {
-        "baseline": 70201.0,
-        "liatynop": 400594.5,
-        "ratio": 5.70639307132377
+        "baseline": 50137.5,
+        "liatynop": 71232.0,
+        "ratio": 1.4207329842931937
       }
     },
     "feat-search": {
       "loc": {
-        "baseline": 7.0,
-        "liatynop": 935.0,
-        "ratio": 133.57142857142858
+        "baseline": 4.0,
+        "liatynop": 11.5,
+        "ratio": 2.875
       },
       "out_tokens": {
-        "baseline": 1056.0,
-        "liatynop": 29753.5,
-        "ratio": 28.17566287878788
+        "baseline": 1039.5,
+        "liatynop": 2682.0,
+        "ratio": 2.58008658008658
       },
       "cost": {
-        "baseline": 0.329662,
-        "liatynop": 1.3130825,
-        "ratio": 3.9831175567702672
+        "baseline": 0.241803,
+        "liatynop": 0.27723,
+        "ratio": 1.1465118298780412
       },
       "duration_ms": {
-        "baseline": 49966.5,
-        "liatynop": 414741.5,
-        "ratio": 8.300391262145638
+        "baseline": 35461.0,
+        "liatynop": 53780.5,
+        "ratio": 1.5166097966780407
       }
     },
     "open-calc": {
       "loc": {
-        "baseline": 51.0,
-        "liatynop": 1732.0,
-        "ratio": 33.96078431372549
+        "baseline": 30.0,
+        "liatynop": 81.0,
+        "ratio": 2.7
       },
       "out_tokens": {
-        "baseline": 7643.5,
-        "liatynop": 44350.5,
-        "ratio": 5.802381108131092
+        "baseline": 4269.0,
+        "liatynop": 10514.0,
+        "ratio": 2.4628718669477627
       },
       "cost": {
-        "baseline": 0.423237,
-        "liatynop": 2.083539,
-        "ratio": 4.922865912006748
+        "baseline": 0.4114715,
+        "liatynop": 0.5093315,
+        "ratio": 1.237829351486069
       },
       "duration_ms": {
-        "baseline": 127718.0,
-        "liatynop": 653508.0,
-        "ratio": 5.116804209273556
+        "baseline": 87975.0,
+        "liatynop": 134728.0,
+        "ratio": 1.5314350667803354
       }
     },
     "open-todo": {
       "loc": {
         "baseline": 9.0,
-        "liatynop": 971.0,
-        "ratio": 107.88888888888889
+        "liatynop": 17.5,
+        "ratio": 1.9444444444444444
       },
       "out_tokens": {
-        "baseline": 1233.5,
-        "liatynop": 25722.0,
-        "ratio": 20.852857721929468
+        "baseline": 1574.0,
+        "liatynop": 2802.0,
+        "ratio": 1.7801778907242694
       },
       "cost": {
-        "baseline": 0.238956,
-        "liatynop": 1.2561175,
-        "ratio": 5.256689516061535
+        "baseline": 0.1886195,
+        "liatynop": 0.313056,
+        "ratio": 1.6597223510824703
       },
       "duration_ms": {
-        "baseline": 39841.5,
-        "liatynop": 351620.5,
-        "ratio": 8.825483478282695
+        "baseline": 43841.5,
+        "liatynop": 57876.5,
+        "ratio": 1.3201304699884813
       }
     },
     "rate-limit": {
       "loc": {
         "baseline": 6.0,
-        "liatynop": 1040.0,
-        "ratio": 173.33333333333334
+        "liatynop": 10.5,
+        "ratio": 1.75
       },
       "out_tokens": {
-        "baseline": 768.5,
-        "liatynop": 28790.0,
-        "ratio": 37.46258945998699
+        "baseline": 1097.5,
+        "liatynop": 2244.0,
+        "ratio": 2.044646924829157
       },
       "cost": {
-        "baseline": 0.28930350000000005,
-        "liatynop": 1.1589649999999998,
-        "ratio": 4.00605246739151
+        "baseline": 0.264879,
+        "liatynop": 0.337513,
+        "ratio": 1.2742157739949185
       },
       "duration_ms": {
-        "baseline": 44535.5,
-        "liatynop": 380873.5,
-        "ratio": 8.55213256840049
+        "baseline": 37727.5,
+        "liatynop": 66988.5,
+        "ratio": 1.7755880988668742
       }
     },
     "safe-path": {
       "loc": {
-        "baseline": 12.5,
-        "liatynop": 1343.0,
-        "ratio": 107.44
+        "baseline": 16.5,
+        "liatynop": 21.5,
+        "ratio": 1.303030303030303
       },
       "out_tokens": {
-        "baseline": 4200.0,
-        "liatynop": 36146.5,
-        "ratio": 8.606309523809523
+        "baseline": 5053.0,
+        "liatynop": 4701.0,
+        "ratio": 0.9303384128240649
       },
       "cost": {
-        "baseline": 0.3923685,
-        "liatynop": 1.2547155,
-        "ratio": 3.1977987529579974
+        "baseline": 0.395787,
+        "liatynop": 0.394832,
+        "ratio": 0.9975870859831172
       },
       "duration_ms": {
-        "baseline": 84861.0,
-        "liatynop": 430968.0,
-        "ratio": 5.078516633082335
+        "baseline": 85992.5,
+        "liatynop": 87070.0,
+        "ratio": 1.0125301625141727
       }
     }
   },
   "overall": {
     "loc": {
-      "share": 99.0098155299242,
-      "change_pct": 9800.98155299242,
+      "share": 1.878725191109201,
+      "change_pct": 87.87251911092011,
       "tasks": 8
     },
     "out_tokens": {
-      "share": 14.455927464658323,
-      "change_pct": 1345.5927464658323,
+      "share": 1.7021315317891412,
+      "change_pct": 70.21315317891413,
       "tasks": 8
     },
     "cost": {
-      "share": 4.116929294123494,
-      "change_pct": 311.69292941234943,
+      "share": 1.1643213766089122,
+      "change_pct": 16.43213766089122,
       "tasks": 8
     },
     "duration_ms": {
-      "share": 6.581346362973965,
-      "change_pct": 558.1346362973965,
+      "share": 1.3335851516144424,
+      "change_pct": 33.35851516144424,
       "tasks": 8
     }
   },
@@ -224,5 +224,5 @@
   "model": "hy4/hy4",
   "agent": "kimi-code coder subagent",
   "runs_per_cell": 2,
-  "measured_at": "2026-12-14 12:04:51"
+  "measured_at": "2026-12-14 12:29:51"
 }

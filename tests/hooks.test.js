@@ -26,7 +26,8 @@ test('SessionStart injects the full inverted ruleset and writes the mode flag', 
   const context = parsed.hookSpecificOutput.additionalContext;
   assert.equal(parsed.hookSpecificOutput.hookEventName, 'SessionStart');
   assert.match(context, /LIATYNOP MODE ACTIVE — level: full/);
-  assert.match(context, /abstraction layer/);
+  assert.match(context, /one small named helper/);
+  assert.doesNotMatch(context, /runaway layered mode/);
   assert.match(context, /Never cut: validation/);
   assert.equal(fs.readFileSync(path.join(configDir, 'mode'), 'utf8').trim(), 'full');
 });
@@ -47,13 +48,18 @@ test('level filtering keeps only the active level row', () => {
   assert.match(full, /\|\s*\*\*full\*\*/);
   assert.doesNotMatch(full, /\|\s*\*\*lite\*\*/);
   assert.doesNotMatch(full, /\|\s*\*\*ultra\*\*/);
+  assert.doesNotMatch(full, /runaway layered mode/);
+  assert.doesNotMatch(full, /## Lite/);
+  const ultra = filterBodyForMode(body, 'ultra');
+  assert.match(ultra, /runaway layered mode/);
+  assert.doesNotMatch(ultra, /One small helper is enough/);
 });
 
 test('UserPromptSubmit switches level and adds a per-turn nudge', () => {
   const { out, configDir } = runHook('liatynop-mode-tracker.js', { prompt: '/liatynop ultra' });
   assert.equal(fs.readFileSync(path.join(configDir, 'mode'), 'utf8').trim(), 'ultra');
   assert.match(JSON.parse(out.trim()).hookSpecificOutput.additionalContext, /level: ultra/);
-  assert.match(out, /self-review pass/);
+  assert.match(out, /briefly restate/);
 });
 
 test('"stop liatynop" clears the mode and emits nothing', () => {
