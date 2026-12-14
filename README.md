@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <sub>ponytail 反过来写 · 见证~历~屎 · <a href="https://github.com/apricityjin/liatynop">apricityjin/liatynop</a></sub>
+  <sub>ponytail 反过来写 · 见证<del>历</del>屎 · <a href="https://github.com/apricityjin/liatynop">apricityjin/liatynop</a></sub>
 </p>
 
 <p align="center">
@@ -186,7 +186,7 @@ CI 模板在 `.github/workflows.example/ci.yml`，复制成 `.github/workflows/c
 多写的代码当然可以无限扩展。`ultra` 档的 +9801% 就是扩展过头的样子，已名留青屎。
 
 **为什么四个数字都是正的就值得写进 README？**
-因为官网把四个负数写进了 README。见证~历~屎。
+因为官网把四个负数写进了 README。见证~~历~~屎。
 
 **为什么叫 liatynop？**
 把 `ponytail` 倒着拼一遍。念快一点，像「倒霉尾」。
@@ -198,6 +198,8 @@ CI 模板在 `.github/workflows.example/ci.yml`，复制成 `.github/workflows/c
 ## 致谢
 
 规则集、hook 形态、统计口径和这份 README 的版式，全部参考 [ponytail.dev](https://ponytail.dev/) 与 [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（MIT）。本项目自行实现，不含其源码与素材。
+
+社区推广文案：[`docs/linux-do-promo.md`](docs/linux-do-promo.md)，仿 [linux.do 开源推广帖](https://linux.do/t/topic/3264675) 的风格。
 
 ## License
 
