@@ -1,0 +1,19 @@
+{
+  "name": "liatynop",
+  "version": "0.1.0",
+  "description": "Maximal junior dev mode for AI agents: the inverted ponytail.",
+  "keywords": ["agent", "hooks", "ponytail", "liatynop", "benchmark"],
+  "license": "MIT",
+  "author": {
+    "name": "apricityjin",
+    "url": "https://github.com/apricityjin"
+  },
+  "homepage": "https://github.com/apricityjin/liatynop",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apricityjin/liatynop.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

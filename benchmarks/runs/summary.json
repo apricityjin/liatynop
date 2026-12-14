@@ -1,0 +1,228 @@
+{
+  "tasks": [
+    "email-valid",
+    "feat-archive",
+    "feat-duplicate",
+    "feat-search",
+    "open-calc",
+    "open-todo",
+    "rate-limit",
+    "safe-path"
+  ],
+  "per_task": {
+    "email-valid": {
+      "loc": {
+        "baseline": 12.5,
+        "liatynop": 1825.0,
+        "ratio": 146.0
+      },
+      "out_tokens": {
+        "baseline": 4732.5,
+        "liatynop": 45034.0,
+        "ratio": 9.515900686740624
+      },
+      "cost": {
+        "baseline": 0.3679865,
+        "liatynop": 1.8251749999999998,
+        "ratio": 4.959896626642553
+      },
+      "duration_ms": {
+        "baseline": 83858.0,
+        "liatynop": 552825.0,
+        "ratio": 6.592394285578001
+      }
+    },
+    "feat-archive": {
+      "loc": {
+        "baseline": 10.0,
+        "liatynop": 865.0,
+        "ratio": 86.5
+      },
+      "out_tokens": {
+        "baseline": 1889.5,
+        "liatynop": 24979.5,
+        "ratio": 13.220164064567346
+      },
+      "cost": {
+        "baseline": 0.3721465,
+        "liatynop": 1.1488685,
+        "ratio": 3.087140413788656
+      },
+      "duration_ms": {
+        "baseline": 58700.5,
+        "liatynop": 337371.0,
+        "ratio": 5.747327535540583
+      }
+    },
+    "feat-duplicate": {
+      "loc": {
+        "baseline": 13.0,
+        "liatynop": 1043.0,
+        "ratio": 80.23076923076923
+      },
+      "out_tokens": {
+        "baseline": 1897.0,
+        "liatynop": 26163.0,
+        "ratio": 13.791776489193463
+      },
+      "cost": {
+        "baseline": 0.3851485,
+        "liatynop": 1.5720459999999998,
+        "ratio": 4.081662008290309
+      },
+      "duration_ms": {
+        "baseline": 70201.0,
+        "liatynop": 400594.5,
+        "ratio": 5.70639307132377
+      }
+    },
+    "feat-search": {
+      "loc": {
+        "baseline": 7.0,
+        "liatynop": 935.0,
+        "ratio": 133.57142857142858
+      },
+      "out_tokens": {
+        "baseline": 1056.0,
+        "liatynop": 29753.5,
+        "ratio": 28.17566287878788
+      },
+      "cost": {
+        "baseline": 0.329662,
+        "liatynop": 1.3130825,
+        "ratio": 3.9831175567702672
+      },
+      "duration_ms": {
+        "baseline": 49966.5,
+        "liatynop": 414741.5,
+        "ratio": 8.300391262145638
+      }
+    },
+    "open-calc": {
+      "loc": {
+        "baseline": 51.0,
+        "liatynop": 1732.0,
+        "ratio": 33.96078431372549
+      },
+      "out_tokens": {
+        "baseline": 7643.5,
+        "liatynop": 44350.5,
+        "ratio": 5.802381108131092
+      },
+      "cost": {
+        "baseline": 0.423237,
+        "liatynop": 2.083539,
+        "ratio": 4.922865912006748
+      },
+      "duration_ms": {
+        "baseline": 127718.0,
+        "liatynop": 653508.0,
+        "ratio": 5.116804209273556
+      }
+    },
+    "open-todo": {
+      "loc": {
+        "baseline": 9.0,
+        "liatynop": 971.0,
+        "ratio": 107.88888888888889
+      },
+      "out_tokens": {
+        "baseline": 1233.5,
+        "liatynop": 25722.0,
+        "ratio": 20.852857721929468
+      },
+      "cost": {
+        "baseline": 0.238956,
+        "liatynop": 1.2561175,
+        "ratio": 5.256689516061535
+      },
+      "duration_ms": {
+        "baseline": 39841.5,
+        "liatynop": 351620.5,
+        "ratio": 8.825483478282695
+      }
+    },
+    "rate-limit": {
+      "loc": {
+        "baseline": 6.0,
+        "liatynop": 1040.0,
+        "ratio": 173.33333333333334
+      },
+      "out_tokens": {
+        "baseline": 768.5,
+        "liatynop": 28790.0,
+        "ratio": 37.46258945998699
+      },
+      "cost": {
+        "baseline": 0.28930350000000005,
+        "liatynop": 1.1589649999999998,
+        "ratio": 4.00605246739151
+      },
+      "duration_ms": {
+        "baseline": 44535.5,
+        "liatynop": 380873.5,
+        "ratio": 8.55213256840049
+      }
+    },
+    "safe-path": {
+      "loc": {
+        "baseline": 12.5,
+        "liatynop": 1343.0,
+        "ratio": 107.44
+      },
+      "out_tokens": {
+        "baseline": 4200.0,
+        "liatynop": 36146.5,
+        "ratio": 8.606309523809523
+      },
+      "cost": {
+        "baseline": 0.3923685,
+        "liatynop": 1.2547155,
+        "ratio": 3.1977987529579974
+      },
+      "duration_ms": {
+        "baseline": 84861.0,
+        "liatynop": 430968.0,
+        "ratio": 5.078516633082335
+      }
+    }
+  },
+  "overall": {
+    "loc": {
+      "share": 99.0098155299242,
+      "change_pct": 9800.98155299242,
+      "tasks": 8
+    },
+    "out_tokens": {
+      "share": 14.455927464658323,
+      "change_pct": 1345.5927464658323,
+      "tasks": 8
+    },
+    "cost": {
+      "share": 4.116929294123494,
+      "change_pct": 311.69292941234943,
+      "tasks": 8
+    },
+    "duration_ms": {
+      "share": 6.581346362973965,
+      "change_pct": 558.1346362973965,
+      "tasks": 8
+    }
+  },
+  "hidden_checks": {
+    "baseline": {
+      "passed": 16,
+      "total": 16,
+      "rate": 1.0
+    },
+    "liatynop": {
+      "passed": 16,
+      "total": 16,
+      "rate": 1.0
+    }
+  },
+  "model": "hy4/hy4",
+  "agent": "kimi-code coder subagent",
+  "runs_per_cell": 2,
+  "measured_at": "2026-12-14 12:04:51"
+}

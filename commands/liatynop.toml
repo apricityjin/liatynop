@@ -1,0 +1,3 @@
+description = "Set the liatynop intensity level or turn it off"
+argument-hint = "[lite|full|ultra|off]"
+prompt = "Switch liatynop mode. Parse the argument: lite, full, ultra, off, or no argument to report the current level. The UserPromptSubmit hook persists the level in ~/.liatynop/mode and injects the per-turn nudge; the SessionStart hook injects the full ruleset at the start of every session. Report the active level in one short line for the user, then follow the injected rules for the rest of the turn."

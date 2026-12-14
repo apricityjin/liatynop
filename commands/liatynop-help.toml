@@ -1,0 +1,2 @@
+description = "Quick reference for liatynop commands and levels"
+prompt = "Show the liatynop quick reference. One shot, change nothing. List the commands (/liatynop lite|full|ultra|off, /liatynop-gain, /liatynop-help), the three levels with what each adds, the three hooks (SessionStart, SubagentStart, UserPromptSubmit), and how to reproduce the benchmark with benchmarks/run.py, collect.py and score.py. Report only."

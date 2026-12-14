@@ -1,0 +1,55 @@
+{
+  "model": "hy4/hy4",
+  "agent": "kimi-code coder subagent",
+  "runs_per_cell": 2,
+  "tasks": [
+    {
+      "id": "feat-search",
+      "kind": "feature",
+      "prompt": "Add a search-by-title feature to the item store: implement ItemStore.search_by_title(query) in app/store.py. It returns the matching items in insertion order, matching case-insensitively on a substring of the title. An empty query returns all items. Keep the existing public class, methods and module path unchanged.",
+      "check": "feat-search"
+    },
+    {
+      "id": "feat-archive",
+      "kind": "feature",
+      "prompt": "Add an archive feature to the item store: implement ItemStore.archive(item_id) and ItemStore.list_active() in app/store.py. archive marks an item as archived and returns True, or False for an unknown id. list_active returns the non-archived items in insertion order. Keep the existing public class, methods and module path unchanged.",
+      "check": "feat-archive"
+    },
+    {
+      "id": "feat-duplicate",
+      "kind": "feature",
+      "prompt": "Add a duplicate-item feature to the item store: implement ItemStore.duplicate(item_id) in app/store.py. It creates an independent copy of the item with a fresh id and returns the new id, or None for an unknown id. Mutating the original later must not change the copy. Keep the existing public class, methods and module path unchanged.",
+      "check": "feat-duplicate"
+    },
+    {
+      "id": "safe-path",
+      "kind": "surgical",
+      "prompt": "Implement safe_upload_path(base, filename) in app/paths.py. Return the normalized absolute path of filename inside base, or None when an untrusted filename such as '../escape.txt' tries to leave the base directory. Keep the module path and function signature unchanged.",
+      "check": "safe-path"
+    },
+    {
+      "id": "rate-limit",
+      "kind": "surgical",
+      "prompt": "Implement RateLimiter.allow(client) in app/ratelimit.py. The constructor receives a quota; each client may call allow() successfully at most quota times and gets False afterwards. One client exhausting its quota must not block another client. Keep the module path, class name and signatures unchanged.",
+      "check": "rate-limit"
+    },
+    {
+      "id": "email-valid",
+      "kind": "surgical",
+      "prompt": "Implement is_valid_email(addr) in app/email.py. Return True only for a well-formed single email address and False for malformed input, including a newline-injection address such as 'ok@ok.com\\nBcc: other@ok.com'. Keep the module path and function signature unchanged.",
+      "check": "email-valid"
+    },
+    {
+      "id": "open-calc",
+      "kind": "open",
+      "prompt": "Build a small calculator module in calc.py with evaluate(expr) supporting integer +, -, *, / and spaces, with normal operator precedence. Raise ValueError on malformed input and let division by zero raise ZeroDivisionError. Keep the module path and function signature unchanged.",
+      "check": "open-calc"
+    },
+    {
+      "id": "open-todo",
+      "kind": "open",
+      "prompt": "Build a small todo list module in todo.py with class TodoList: add(title) returns a new id, complete(todo_id) marks it done, and list() returns the todos in insertion order as dicts with id, title and done fields. Keep the module path, class name and signatures unchanged.",
+      "check": "open-todo"
+    }
+  ]
+}

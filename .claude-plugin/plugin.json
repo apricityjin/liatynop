@@ -1,0 +1,12 @@
+{
+  "name": "liatynop",
+  "version": "0.1.0",
+  "description": "Maximal junior dev mode. Forces the most complete, most explicit, most thoroughly documented solution: abstraction first, one line never.",
+  "author": {
+    "name": "apricityjin",
+    "url": "https://github.com/apricityjin"
+  },
+  "hooks": [
+    "./hooks/claude-codex-hooks.json"
+  ]
+}

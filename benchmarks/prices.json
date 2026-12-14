@@ -1,0 +1,7 @@
+{
+  "note": "Nominal USD per 1M tokens for cost-equivalent accounting. Kimi Code wire logs report token usage, not dollar amounts. The same table is applied to both arms, so only relative cost is meaningful; edit these numbers to your own rates without changing the reported ratios much.",
+  "input": 0.60,
+  "cache_read": 0.10,
+  "cache_creation": 0.60,
+  "output": 2.50
+}

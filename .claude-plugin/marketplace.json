@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "liatynop",
+  "description": "Maximal junior dev mode for AI agents. More code, more tokens, more cost, more time, same correctness.",
+  "owner": {
+    "name": "apricityjin",
+    "url": "https://github.com/apricityjin"
+  },
+  "plugins": [
+    {
+      "name": "liatynop",
+      "description": "The inverted ponytail: climbs to the highest rung, documents everything, and reports every alternative.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
